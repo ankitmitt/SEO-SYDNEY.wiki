@@ -27,11 +27,17 @@ o	Submission to Web 2.0 medium ( social networking sites)
 o	Blogging
 •	Analysis and tracking of the performance of SEO Sydney efforts
 •	Submission of regular reports to the customer
+
+
 They  also provide the following services separate from the SEO package, for those who want to use the full range of SEO services Sydney.
+
 1.	Link building: We will be happy to make your site easily navigable by developing internal cross links and also by creating quality inbound and reciprocal links from other sites.
 2.	Local Business Listings: We also provide the facility of listing your site in appropriate categories of various regional directories and classifieds like yellow pages.
 3.	Social Media Optimisation (SMO): Social Media, in the form of networking sites, has millions of members worldwide. The same can be utilised for quickly spreading the word about your company and its latest offerings among the members. It offers a very good platform for blogging, creating brand awareness and for doing publicity.
-4.	Content Writing Services by SEO Sydney: Our content writers are experts in writing on different subject matters, in different styles and for different purposes. We offer the following creative and unique content writing services for clients from diverse work areas. We provide content solutions for:
+4.	Content Writing Services by SEO Sydney: Our content writers are experts in writing on different subject matters, in different styles and for different purposes. We offer the following creative and unique content writing services for clients from diverse work areas.
+
+We provide content solutions for:
+
 1.	Web content
 2.	SEO content (optimised for keywords)
 1.	Articles
