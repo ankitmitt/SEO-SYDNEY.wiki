@@ -48,5 +48,6 @@ We provide content solutions for:
 5.	Newsletters
 6.	Research works on businesses
 7.	Content for brochures, pamphlets and catalogues.
-At  SEO Sydney Company, seek to take onto ourselves all the hassles involved in the internet-based marketing of your products and services. They  working to achieve a satisfied and happy client and consider our efforts successful when these meet client’s goals.
+At  [SEO Sydney](https://www.seosydneyservices.com.au
+) Company, seek to take onto ourselves all the hassles involved in the internet-based marketing of your products and services. They  working to achieve a satisfied and happy client and consider our efforts successful when these meet client’s goals.
 
